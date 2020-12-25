@@ -11,7 +11,7 @@ I link sono generati in modo totalmente casuale, perciò alcuni possono funziona
 
 ---
 
-## Come accedere ai link?
+## Come utilizzare i link?
 
 Con il semplice utilizzo di [Tor Browser](https://www.torproject.org/) oppure facendo una particolare configurazione del tuo browser preferito seguendo questa [guida](https://www.tecmint.com/use-tor-network-in-web-browser/). 
 
